@@ -1,0 +1,16 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - cd winterwise-app && npm ci
+    build:
+      commands:
+        - cd winterwise-app && npm run build
+  artifacts:
+    baseDirectory: winterwise-app/dist
+    files:
+      - '**/*'
+  cache:
+    paths:
+      - winterwise-app/node_modules/**/*
