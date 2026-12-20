@@ -1,0 +1,87 @@
+:root {
+  /* Stitch Dark Winter Palette */
+  --bg-outer: #05070b;
+  --bg-canvas: #090d14;
+  --bg-surface: rgba(15, 21, 31, 0.84);
+  --bg-surface-elevated: #141c29;
+  --bg-surface-hover: #1a2434;
+  --bg-nav: #0b1018;
+  --bg-nav-active: #121b29;
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+
+  --text-primary: #f3f6fb;
+  --text-secondary: #98a6ba;
+  --text-muted: #6f7d91;
+
+  --accent-ice: #8ec5ff;
+  --accent-ice-soft: rgba(142, 197, 255, 0.16);
+
+  --warning-bg: rgba(186, 122, 45, 0.12);
+  --warning-border: rgba(218, 152, 68, 0.34);
+  --warning-text: #eab060;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    Oxygen, Ubuntu, Cantarell, sans-serif;
+
+  /* Layout */
+  --app-max-width: 430px;
+  --page-px: 18px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-outer);
+  color: var(--text-primary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent-ice);
+  outline-offset: 2px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

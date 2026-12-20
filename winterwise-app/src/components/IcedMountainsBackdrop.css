@@ -1,0 +1,17 @@
+.ww-mountains {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 220px;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.ww-mountains-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}

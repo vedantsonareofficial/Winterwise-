@@ -1,33 +1,27 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-
-# Environment variables
+# Private files & all environment files (never commit)
+private/
 .env
-.env.local
-.env.*.local
+.env.*
+**/.env
+**/.env.*
 
-# AWS
-.aws-sam
+# Secrets, keys & certificates
+*.pem
+*.key
+*credentials*
+
+# AWS SAM & Lambda build outputs
+.aws-sam/
 samconfig.toml
+aws/dist/
+
+# Dependencies & frontend build outputs
+node_modules/
+winterwise-app/node_modules/
+winterwise-app/dist/
+winterwise-app/dist-ssr/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

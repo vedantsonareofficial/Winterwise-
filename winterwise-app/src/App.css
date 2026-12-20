@@ -1,0 +1,65 @@
+/* Shared Stitch surface and typography helpers */
+.ww-stage-stub {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ww-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ww-eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.ww-meta-time {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.ww-page-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ww-page-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+}
+
+.ww-page-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.ww-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+}
+
+.ww-stub-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.ww-stub-copy {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}

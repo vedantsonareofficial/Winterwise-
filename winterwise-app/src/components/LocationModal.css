@@ -1,0 +1,181 @@
+.ww-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(3, 6, 11, 0.76);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 12px;
+  z-index: 50;
+}
+
+@media (min-width: 480px) {
+  .ww-modal-backdrop {
+    align-items: center;
+  }
+}
+
+.ww-modal-sheet {
+  width: 100%;
+  max-width: 400px;
+  background-color: #0f151f;
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+.ww-modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ww-modal-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ww-modal-close {
+  font-size: 0.84375rem;
+  font-weight: 500;
+  color: var(--accent-ice);
+  padding: 4px 8px;
+}
+
+.ww-mode-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  padding: 4px;
+  border-radius: 12px;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+}
+
+.ww-mode-tab {
+  padding: 7px 10px;
+  border-radius: 9px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.ww-mode-tab--active {
+  background-color: var(--bg-surface-elevated);
+  color: var(--accent-ice);
+}
+
+.ww-modal-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.875rem;
+  outline: none;
+}
+
+.ww-modal-input:focus {
+  border-color: var(--accent-ice);
+}
+
+.ww-modal-input::placeholder {
+  color: var(--text-muted);
+}
+
+.ww-geo-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  background-color: var(--accent-ice-soft);
+  border: 1px solid rgba(142, 197, 255, 0.25);
+  color: var(--accent-ice);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.ww-geo-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.ww-geo-icon {
+  width: 15px;
+  height: 15px;
+}
+
+.ww-modal-error {
+  font-size: 0.78125rem;
+  color: var(--warning-text);
+}
+
+.ww-modal-list-label {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.ww-modal-list {
+  display: flex;
+  flex-direction: column;
+  max-height: 240px;
+  overflow-y: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-canvas);
+}
+
+.ww-modal-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 12px;
+  text-align: left;
+  transition: background-color 0.15s ease;
+}
+
+.ww-modal-item + .ww-modal-item {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.ww-modal-item:hover {
+  background-color: var(--bg-surface-elevated);
+}
+
+.ww-modal-item--active {
+  background-color: var(--bg-nav-active);
+}
+
+.ww-modal-item-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ww-modal-item-region {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-align: right;
+}
+
+.ww-modal-empty {
+  padding: 14px;
+  text-align: center;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}

@@ -1,0 +1,88 @@
+.ww-state-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 22px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ww-state-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ww-state-note {
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.ww-state-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.ww-state-btn {
+  padding: 8px 13px;
+  border-radius: 10px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.ww-state-btn--primary {
+  background-color: var(--accent-ice);
+  color: #07101b;
+}
+
+.ww-state-btn--ghost {
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-strong);
+  color: var(--text-secondary);
+}
+
+.ww-skeleton {
+  border-radius: 10px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.04) 25%,
+    rgba(142, 197, 255, 0.1) 50%,
+    rgba(255, 255, 255, 0.04) 75%
+  );
+  background-size: 200% 100%;
+  animation: ww-shimmer 1.4s ease infinite;
+}
+
+.ww-skeleton--sm {
+  width: 38%;
+  height: 14px;
+}
+
+.ww-skeleton--lg {
+  width: 48%;
+  height: 52px;
+}
+
+.ww-skeleton--md {
+  width: 72%;
+  height: 16px;
+}
+
+@keyframes ww-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ww-skeleton {
+    animation: none;
+  }
+}

@@ -1,0 +1,8 @@
+.ww-chart-wrap {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.ww-chart-wrap .recharts-text {
+  font-variant-numeric: tabular-nums;
+}

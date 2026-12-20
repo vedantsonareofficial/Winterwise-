@@ -1,0 +1,376 @@
+.ww-today {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ww-error-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background-color: rgba(252, 92, 101, 0.12);
+  border: 1px solid rgba(252, 92, 101, 0.35);
+  color: #ffb4b8;
+  font-size: 0.78125rem;
+}
+
+.ww-retry-btn {
+  padding: 4px 10px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--text-primary);
+  font-size: 0.75rem;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.ww-hero-card--loading {
+  opacity: 0.78;
+  transition: opacity 0.2s ease;
+}
+
+.ww-hero-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  background: radial-gradient(
+      circle at 80% 35%,
+      rgba(104, 152, 208, 0.18) 0%,
+      rgba(22, 34, 52, 0.3) 45%,
+      transparent 75%
+    ),
+    linear-gradient(
+      155deg,
+      rgba(19, 30, 46, 0.86) 0%,
+      rgba(13, 20, 32, 0.84) 55%,
+      rgba(10, 15, 24, 0.84) 100%
+    );
+  padding: 18px 18px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Subtle static snow-particle texture matching the Stitch hero card */
+.ww-hero-snow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.55;
+  background-image: radial-gradient(1px 1px at 14% 22%, rgba(255, 255, 255, 0.45) 50%, transparent 100%),
+    radial-gradient(1.2px 1.2px at 36% 14%, rgba(255, 255, 255, 0.3) 50%, transparent 100%),
+    radial-gradient(1px 1px at 54% 38%, rgba(255, 255, 255, 0.4) 50%, transparent 100%),
+    radial-gradient(1.4px 1.4px at 72% 18%, rgba(200, 226, 255, 0.45) 50%, transparent 100%),
+    radial-gradient(1px 1px at 88% 42%, rgba(255, 255, 255, 0.35) 50%, transparent 100%),
+    radial-gradient(1.2px 1.2px at 62% 66%, rgba(255, 255, 255, 0.32) 50%, transparent 100%),
+    radial-gradient(1px 1px at 82% 72%, rgba(200, 226, 255, 0.4) 50%, transparent 100%),
+    radial-gradient(1px 1px at 45% 74%, rgba(255, 255, 255, 0.25) 50%, transparent 100%),
+    radial-gradient(1px 1px at 26% 64%, rgba(255, 255, 255, 0.28) 50%, transparent 100%);
+}
+
+.ww-hero-main {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ww-hero-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.ww-hero-temp {
+  font-size: 3.5rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.ww-hero-condition {
+  font-size: 1.0625rem;
+  font-weight: 500;
+  color: #e6ecf5;
+  margin-bottom: 3px;
+}
+
+.ww-hero-feels {
+  font-size: 0.84375rem;
+  color: var(--text-secondary);
+}
+
+.ww-hero-footer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.ww-hero-wind-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.ww-hero-wind-icon {
+  width: 15px;
+  height: 15px;
+  color: var(--text-muted);
+}
+
+.ww-hero-wind-speed {
+  font-size: 0.84375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Warning Banner */
+.ww-precaution-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--warning-bg);
+  border: 1px solid var(--warning-border);
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.ww-precaution-banner:hover {
+  background: rgba(186, 122, 45, 0.17);
+  border-color: rgba(218, 152, 68, 0.48);
+}
+
+.ww-precaution-banner--calm {
+  background: var(--bg-surface);
+  border-color: var(--border-subtle);
+}
+
+.ww-precaution-banner--calm:hover {
+  background: var(--bg-surface-elevated);
+  border-color: var(--border-strong);
+}
+
+.ww-precaution-banner--calm .ww-precaution-icon {
+  color: var(--accent-ice);
+}
+
+.ww-precaution-banner--calm .ww-precaution-title {
+  color: var(--text-primary);
+}
+
+.ww-precaution-banner--calm .ww-precaution-copy {
+  color: var(--text-secondary);
+}
+
+.ww-precaution-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.ww-precaution-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ww-precaution-icon {
+  width: 16px;
+  height: 16px;
+  color: var(--warning-text);
+  flex-shrink: 0;
+}
+
+.ww-precaution-title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #f3c886;
+}
+
+.ww-precaution-chevron {
+  width: 16px;
+  height: 16px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.ww-precaution-copy {
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: #c7bba9;
+}
+
+/* At a glance grid */
+.ww-glance-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 2px;
+}
+
+.ww-glance-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.ww-glance-title {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ww-glance-subtitle {
+  font-size: 0.78125rem;
+  color: var(--text-muted);
+}
+
+.ww-glance-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ww-metric-tile {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 13px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ww-metric-label-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ww-metric-icon {
+  width: 14px;
+  height: 14px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.ww-metric-label {
+  font-size: 0.78125rem;
+  color: var(--text-secondary);
+}
+
+.ww-metric-value {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+/* Footer note & live/stale transparency bar */
+.ww-source-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 2px;
+}
+
+.ww-source-note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.ww-source-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ww-source-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.ww-status-pill {
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  flex-shrink: 0;
+}
+
+.ww-status-pill--live {
+  color: #9de4b8;
+  background-color: rgba(38, 222, 129, 0.14);
+}
+
+.ww-status-pill--warn {
+  color: var(--warning-text);
+  background-color: var(--warning-bg);
+}
+
+.ww-status-pill--muted {
+  color: var(--text-secondary);
+  background-color: var(--bg-surface-elevated);
+}
+
+.ww-refresh-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.ww-refresh-btn:hover:not(:disabled) {
+  color: var(--accent-ice);
+  border-color: rgba(142, 197, 255, 0.35);
+}
+
+.ww-refresh-btn:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.ww-refresh-icon {
+  width: 14px;
+  height: 14px;
+}
+
+.ww-refresh-icon--spin {
+  animation: ww-spin 0.9s linear infinite;
+}
+
+@keyframes ww-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

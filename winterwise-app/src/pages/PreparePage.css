@@ -1,0 +1,308 @@
+.ww-prepare {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ww-priority-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 15px 16px;
+  border-radius: 16px;
+  background: var(--warning-bg);
+  border: 1px solid var(--warning-border);
+}
+
+.ww-priority-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--warning-text);
+  margin-bottom: 2px;
+}
+
+.ww-priority-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.ww-priority-title {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ww-priority-copy {
+  font-size: 0.84375rem;
+  line-height: 1.45;
+  color: #c7bba9;
+}
+
+/* Outdoor checklist */
+.ww-checklist-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ww-checklist-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.ww-checklist-heading {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ww-ready-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.ww-checklist-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.ww-check-row {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  text-align: left;
+  transition: background-color 0.15s ease;
+}
+
+.ww-check-row + .ww-check-row {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.ww-check-row:hover {
+  background-color: rgba(255, 255, 255, 0.025);
+}
+
+.ww-checkbox {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  border-radius: 5px;
+  border: 1.5px solid rgba(255, 255, 255, 0.24);
+  background-color: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.ww-checkbox--checked {
+  background-color: var(--accent-ice);
+  border-color: var(--accent-ice);
+}
+
+.ww-checkbox-tick {
+  width: 12px;
+  height: 12px;
+  color: #07101b;
+}
+
+.ww-check-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ww-check-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ww-check-sub {
+  font-size: 0.78125rem;
+  color: var(--text-secondary);
+}
+
+.ww-priority-card--calm {
+  background: var(--bg-surface);
+  border-color: var(--border-subtle);
+}
+
+.ww-priority-card--calm .ww-priority-eyebrow {
+  color: var(--accent-ice);
+}
+
+.ww-priority-card--calm .ww-priority-copy {
+  color: var(--text-secondary);
+}
+
+/* Safety footer & transparent rule inspector */
+.ww-safety-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ww-safety-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  font-size: 0.78125rem;
+  line-height: 1.45;
+  color: var(--text-muted);
+}
+
+.ww-safety-icon {
+  width: 14px;
+  height: 14px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.ww-rules-toggle {
+  align-self: flex-start;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--accent-ice);
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.ww-rules-toggle:hover {
+  background-color: var(--bg-surface-hover);
+  border-color: rgba(142, 197, 255, 0.35);
+}
+
+.ww-rules-panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ww-rules-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ww-rules-badge {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  color: var(--accent-ice);
+  background-color: var(--accent-ice-soft);
+}
+
+.ww-rules-summary {
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.ww-rules-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ww-rule-item {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ww-rule-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ww-rule-label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ww-rule-sev {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.ww-rule-sev--high {
+  color: var(--warning-text);
+}
+
+.ww-rule-sev--medium {
+  color: var(--accent-ice);
+}
+
+.ww-rule-sev--low {
+  color: var(--text-muted);
+}
+
+.ww-rule-meta {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.ww-rules-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.ww-rules-subhead {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ww-rule-check-line {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--text-secondary);
+}
+
+.ww-rule-check-line strong {
+  color: var(--text-primary);
+  font-weight: 500;
+}
