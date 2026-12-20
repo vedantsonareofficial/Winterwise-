@@ -1,0 +1,56 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: WinterWise serverless backend (Amazon API Gateway HTTP API + AWS Lambda)
+
+Globals:
+  Function:
+    Timeout: 10
+    MemorySize: 256
+
+Resources:
+  WinterWiseHttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      CorsConfiguration:
+        AllowOrigins:
+          - '*'
+        AllowMethods:
+          - GET
+          - OPTIONS
+        AllowHeaders:
+          - Content-Type
+
+  WinterWiseApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: winterwise-weather-api
+      CodeUri: dist/
+      Handler: index.handler
+      Runtime: nodejs20.x
+      Architectures:
+        - arm64
+      Description: Fetches Open-Meteo weather/geocoding and runs WinterWise transparent recommendations
+      Events:
+        GetHealth:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref WinterWiseHttpApi
+            Path: /health
+            Method: GET
+        GetWeather:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref WinterWiseHttpApi
+            Path: /weather
+            Method: GET
+        GetLocations:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref WinterWiseHttpApi
+            Path: /locations
+            Method: GET
+
+Outputs:
+  ApiInvokeUrl:
+    Description: Base URL for WinterWise HTTP API Gateway
+    Value: !Sub 'https://${WinterWiseHttpApi}.execute-api.${AWS::Region}.amazonaws.com'
